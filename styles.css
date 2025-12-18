@@ -1,0 +1,21 @@
+body {
+    margin: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif
+}
+
+.face-card {
+    width: 150px;
+    height: auto;
+}
+
+.card {
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    width: 400px;
+    margin: 0 auto;
+    text-align: center;
+    background: #caf0f8;
+    color: #343a40;
+    border-bottom: 8px solid #52796f;
+}
